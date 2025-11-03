@@ -1,0 +1,16 @@
+@url = https://5tsfval0w0.execute-api.eu-north-1.amazonaws.com/prod/
+
+
+GET {{url}}/empl?id=b25f8c24-174f-4137-892d-f33cdab45f99
+##
+
+
+POST {{url}}/empl
+content-type: application/json
+
+ {
+    "name": "gratien",
+    "possition": "enginner"
+ }
+###
+
