@@ -1,0 +1,12 @@
+{
+  "SimpleGBucketF66F3278": {
+    "DeletionPolicy": "Retain",
+    "Properties": {
+      "VersioningConfiguration": {
+        "Status": "Enabled"
+      }
+    },
+    "Type": "AWS::S3::Bucket",
+    "UpdateReplacePolicy": "Retain"
+  }
+}
